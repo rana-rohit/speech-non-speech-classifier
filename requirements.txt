@@ -1,0 +1,25 @@
+# PyTorch
+torch>=2.0.0
+torchaudio>=2.0.0
+
+# Audio Separation
+demucs>=4.0.0
+
+# Noise Reduction
+noisereduce>=2.0.0
+
+# Speech Recognition
+openai-whisper>=20230314
+
+# Sound Classification
+tensorflow>=2.10.0
+tensorflow-hub>=0.12.0
+
+# Audio Processing
+librosa>=0.10.0
+soundfile>=0.12.0
+
+# Data Processing
+pandas>=1.5.0
+numpy>=1.23.0
+scipy>=1.9.0

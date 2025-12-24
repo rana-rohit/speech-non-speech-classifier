@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project outputs (generated files)
+output/separated/*.wav
+output/transcriptions/*.txt
+output/reports/*.txt
+!output/.gitkeep
+
+# Old output directories (backward compatibility)
+separated/*.wav
+Speech text output/
+Final report/
+
+# Model caches (can be large)
+*.pt
+*.pth
+*.h5
+
+# Temporary files
+*.tmp
+*.log
+
+# Sample audio files (keep directory but not files)
+samples/*.wav
+!samples/README.md
